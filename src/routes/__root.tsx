@@ -6,6 +6,7 @@ import {
   useRouter,
   HeadContent,
   Scripts,
+  type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 
@@ -34,7 +35,7 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   const router = useRouter();
   useEffect(() => {
@@ -72,15 +73,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Rastogi Ladies Suits — Premium Manufacturer & Wholesaler of Ladies Suits in India" },
-      { name: "description", content: "Rastogi Ladies Suits — leading manufacturer and wholesaler of premium designer, cotton, party wear, printed and embroidered ladies suits across India." },
-      { name: "author", content: "Rastogi Ladies Suits" },
-      { property: "og:title", content: "Rastogi Ladies Suits — Premium Manufacturer & Wholesaler of Ladies Suits in India" },
-      { property: "og:description", content: "Rastogi Ladies Suits — leading manufacturer and wholesaler of premium designer, cotton, party wear, printed and embroidered ladies suits across India." },
+      { title: "Raj Threads Emporiam — Premium Manufacturer & Wholesaler of Ladies Suits in India" },
+      { name: "description", content: "Raj Threads Emporiam — leading manufacturer and wholesaler of premium designer, cotton, party wear, printed and embroidered ladies suits across India." },
+      { name: "author", content: "Raj Threads Emporiam" },
+      { property: "og:title", content: "Raj Threads Emporiam — Premium Manufacturer & Wholesaler of Ladies Suits in India" },
+      { property: "og:description", content: "Raj Threads Emporiam — leading manufacturer and wholesaler of premium designer, cotton, party wear, printed and embroidered ladies suits across India." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Rastogi Ladies Suits — Premium Manufacturer & Wholesaler of Ladies Suits in India" },
-      { name: "twitter:description", content: "Rastogi Ladies Suits — leading manufacturer and wholesaler of premium designer, cotton, party wear, printed and embroidered ladies suits across India." },
+      { name: "twitter:title", content: "Raj Threads Emporiam — Premium Manufacturer & Wholesaler of Ladies Suits in India" },
+      { name: "twitter:description", content: "Raj Threads Emporiam — leading manufacturer and wholesaler of premium designer, cotton, party wear, printed and embroidered ladies suits across India." },
       { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/82cb067e-3ca2-4de7-92b6-5c20caceb4dc/id-preview-9ded5f18--a21317c2-c9a5-468c-93e9-c49145c10a0e.lovable.app-1782506214445.png" },
       { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/82cb067e-3ca2-4de7-92b6-5c20caceb4dc/id-preview-9ded5f18--a21317c2-c9a5-468c-93e9-c49145c10a0e.lovable.app-1782506214445.png" },
     ],

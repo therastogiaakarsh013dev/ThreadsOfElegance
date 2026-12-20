@@ -21,15 +21,15 @@ import g5 from "@/assets/gallery-5.jpg";
 const PHONE = "9412208160";
 const PHONE_DISPLAY = "+91 94122 08160";
 const WHATSAPP_URL = `https://wa.me/91${PHONE}?text=${encodeURIComponent(
-  "Hello Rastogi Ladies Suits, I'd like to know more about your wholesale collection."
+  "Hello Raj Threads Emporiam, I'd like to know more about your wholesale collection."
 )}`;
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Rastogi Ladies Suits — Premium Manufacturer & Wholesaler in India" },
+      { title: "Raj Threads Emporiam — Premium Manufacturer & Wholesaler in India" },
       { name: "description", content: "Premium manufacturer and wholesaler of designer, cotton, printed, party wear and embroidered ladies suits. Trusted by retailers across India." },
-      { property: "og:title", content: "Rastogi Ladies Suits" },
+      { property: "og:title", content: "Raj Threads Emporiam" },
       { property: "og:description", content: "Bringing elegance, quality & style to retailers across India." },
       { property: "og:image", content: hero },
       { name: "twitter:image", content: hero },
@@ -117,10 +117,10 @@ function Nav() {
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 py-4">
           <a href="#top" className="flex min-w-0 items-center gap-3">
-            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-gradient-maroon text-ivory font-display text-lg">R</span>
+              <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-gradient-maroon text-ivory font-display text-lg">RT</span>
             <span className="min-w-0">
-              <span className="block truncate font-display text-lg leading-none text-foreground">Rastogi</span>
-              <span className="block truncate text-[10px] tracking-[0.3em] uppercase text-muted-foreground">Ladies Suits</span>
+              <span className="block truncate font-display text-lg leading-none text-foreground">Raj Threads</span>
+              <span className="block truncate text-[10px] tracking-[0.3em] uppercase text-muted-foreground">Emporiam</span>
             </span>
           </a>
           <nav className="hidden lg:flex items-center gap-10">
@@ -257,13 +257,13 @@ function About() {
           <div>
             <div className="flex items-center gap-3 text-primary mb-5">
               <span className="gold-divider" />
-              <span className="text-xs uppercase tracking-[0.4em]">About Rastogi</span>
+              <span className="text-xs uppercase tracking-[0.4em]">About Raj Threads Emporiam</span>
             </div>
             <h2 className="font-display text-4xl lg:text-5xl leading-tight">
               A legacy of <em className="text-gold-gradient not-italic">craftsmanship</em>, delivered across India.
             </h2>
             <p className="mt-6 text-foreground/75 leading-relaxed">
-              For more than two decades, Rastogi Ladies Suits has been a trusted name in the Indian ethnic wear industry — designing, manufacturing and distributing ladies suits that blend traditional artistry with contemporary silhouettes.
+              For more than two decades, Raj Threads Emporiam has been a trusted name in the Indian ethnic wear industry — designing, manufacturing and distributing ladies suits that blend traditional artistry with contemporary silhouettes.
             </p>
             <p className="mt-4 text-foreground/75 leading-relaxed">
               From our in-house production units to our pan-India wholesale network, every piece is built on three pillars: <span className="text-primary">premium fabrics</span>, <span className="text-primary">precision tailoring</span>, and <span className="text-primary">honest wholesale pricing</span>.
@@ -460,7 +460,7 @@ function Gallery() {
 /* ---------- TESTIMONIALS ---------- */
 function Testimonials() {
   const items = [
-    { name: "Anita Sharma", role: "Boutique Owner, Jaipur", quote: "Rastogi has been our most reliable partner for over 8 years. The finish and consistency of their suits keeps our customers coming back." },
+    { name: "Anita Sharma", role: "Boutique Owner, Jaipur", quote: "Raj Threads Emporiam has been our most reliable partner for over 8 years. The finish and consistency of their suits keeps our customers coming back." },
     { name: "Rakesh Verma", role: "Wholesaler, Surat", quote: "Genuine wholesale pricing and a design catalogue that's always fresh. Their party wear range is unmatched in this price segment." },
     { name: "Meera Iyer", role: "Retail Chain, Bengaluru", quote: "From cotton dailies to heavy embroidery — every piece arrives in pristine quality. A truly premium manufacturing partner." },
   ];
@@ -547,7 +547,7 @@ function Contact() {
             <div className="p-8 rounded-sm border border-gold/30 bg-ivory/[0.04]">
               <MapPin className="h-7 w-7 text-gold mb-5" />
               <div className="text-[10px] uppercase tracking-[0.35em] text-gold-soft">Visit</div>
-              <div className="mt-2 font-display text-xl leading-snug">Rastogi Ladies Suits<br/>Manufacturing &amp; Wholesale Unit, India</div>
+              <div className="mt-2 font-display text-xl leading-snug">Raj Threads Emporiam<br/>Manufacturing &amp; Wholesale Unit, India</div>
               <div className="mt-3 text-xs uppercase tracking-widest text-ivory/60">Mon — Sat · 10am — 8pm</div>
             </div>
           </Reveal>
@@ -573,10 +573,10 @@ function Footer() {
         <div className="grid md:grid-cols-4 gap-12 pb-16 border-b border-ivory/10">
           <div className="md:col-span-2">
             <div className="flex items-center gap-3">
-              <span className="grid h-12 w-12 place-items-center rounded-full bg-gradient-maroon font-display text-xl">R</span>
+              <span className="grid h-12 w-12 place-items-center rounded-full bg-gradient-maroon font-display text-xl">RT</span>
               <div>
-                <div className="font-display text-2xl">Rastogi</div>
-                <div className="text-[10px] tracking-[0.3em] uppercase text-ivory/60">Ladies Suits</div>
+                <div className="font-display text-2xl">Raj Threads</div>
+                <div className="text-[10px] tracking-[0.3em] uppercase text-ivory/60">Emporiam</div>
               </div>
             </div>
             <p className="mt-6 text-sm text-ivory/65 max-w-md leading-relaxed">
@@ -612,7 +612,7 @@ function Footer() {
         </div>
 
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ivory/50">
-          <div>© {new Date().getFullYear()} Rastogi Ladies Suits. All rights reserved.</div>
+          <div>© {new Date().getFullYear()} Raj Threads Emporiam. All rights reserved.</div>
           <div className="uppercase tracking-[0.3em] text-[10px]">Crafted with elegance</div>
         </div>
       </div>
